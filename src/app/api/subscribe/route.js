@@ -43,7 +43,15 @@ export async function POST(req) {
       });
     }
     return NextResponse.json(
-      { error: "Something went wrong. Please try again." },
+      {
+        error: "Something went wrong. Please try again.",
+        debug: {
+          code: error.code || null,
+          message: error.message || null,
+          details: error.details || null,
+          hint: error.hint || null,
+        },
+      },
       { status: 500 }
     );
   }
