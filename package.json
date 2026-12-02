@@ -1,0 +1,1 @@
+{"dependencies":{"@supabase/supabase-js":"^2.45.4","next":"^14.2.13","react":"^18.3.1","react-dom":"^18.3.1"},"description":"Pure Home: a cozy home decor, interiors and DIY blog with a Supabase backed admin dashboard.","name":"pure-home","private":true,"scripts":{"build":"next build","dev":"next dev","lint":"next lint","start":"next start"},"version":"1.0.0"}

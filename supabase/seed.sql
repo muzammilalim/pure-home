@@ -1,0 +1,49 @@
+-- Pure Home seed data: the 9 starter articles.
+-- Run supabase/schema.sql first, then run this file in the Supabase SQL Editor.
+-- Safe to run twice: rows are skipped when the slug already exists.
+
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('cozy-living-room-formula', 'The cozy living room formula: layers, light & plants that actually work', 'Living Room', 'One soft base, three layers of texture, warm light at two heights, and green at eye level. The reader-favourite method, step by step.', 'Start with the base you already own: sofa, rug and curtains. Cozy does not come from new furniture, it comes from what you layer on top of it.
+
+Layer one is texture: a knit throw, one linen cushion, one woven basket. Layer two is light: a low table lamp plus a higher pendant or floor lamp, both warm white. Layer three is life: one tall plant, one trailing plant, one small plant on the table.
+
+Keep the palette tight: cream, wood, one earthy accent like rust or sage. When everything else is calm, a single warm colour makes the whole room feel intentional.', 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80&auto=format&fit=crop', 'Warm sunlit living room with cream sofa, cushions and houseplants', '8 min read', true, '2026-12-02 09:00:00+00') on conflict (slug) do nothing;
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('small-kitchen-big-light', 'Small kitchen, big light: 7 lighting fixes under a dinner-out budget', 'Kitchen', 'Under-cabinet strips, one pendant swap and a window trick that makes even a rented kitchen feel twice as bright.', 'Most kitchens have one harsh ceiling light and dark corners exactly where you chop and cook. Fix the corners first: stick-on LED strips under cabinets change the whole room for very little money.
+
+Hang or fake one pendant over the island or table. No wiring? A plug-in pendant with a cord swag hook gives the same look in a rental.
+
+Finally, keep the window ledge clear except for one herb pot. Daylight is the cheapest light you own, don''t block it with clutter.', 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80&auto=format&fit=crop', 'Bright modern kitchen with wooden island and pendant lights', '6 min read', true, '2026-11-28 09:00:00+00') on conflict (slug) do nothing;
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('layer-your-bedding-like-a-designer', 'Layer your bedding like a designer (without buying a whole new set)', 'Bedroom', 'The 3-layer bed: crisp base, soft middle, one folded throw. Plus the cushion maths that stops it looking messy.', 'Designers layer a bed in three: a plain fitted base in white or cream, a duvet folded down by a third, and one textured throw across the foot. You probably own all three already.
+
+Cushions follow simple maths: two sleeping pillows standing, two squares in front, one small rectangle. More than that and the bed looks like a shop display, not a place to sleep.
+
+Choose one accent colour and repeat it exactly twice: the throw and the small cushion. That repetition is what makes it look styled rather than random.', 'https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=800&q=80&auto=format&fit=crop', 'Cozy bedroom with layered bedding and cushions', '6 min read', true, '2026-11-25 09:00:00+00') on conflict (slug) do nothing;
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('tiny-balcony-real-garden', 'Tiny balcony, real garden: a renter-friendly weekend plan', 'Balcony & Garden', 'Rails, shelves and pots, no drilling. How to fit seating, herbs and flowers into even a 1-metre balcony.', 'Measure first, buy second. Most balconies fit one folding bistro set, one narrow shelf unit and rail planters, and that is genuinely enough.
+
+Go vertical: a ladder shelf or shoe-rack style stand holds 8 to 10 pots in the floor space of one. Put trailing plants on top, herbs at hand height, heavy pots at the bottom.
+
+Pick plants for your light, not your wishlist. North balconies thrive with ferns and mint; sunny ones with geraniums, lavender and chillies.', 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&q=80&auto=format&fit=crop', 'Lush balcony garden with potted plants and bistro furniture', '5 min read', true, '2026-11-22 09:00:00+00') on conflict (slug) do nothing;
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('bathroom-spa-corner', 'Turn your bathroom into a calm spa corner with plants & one mirror trick', 'Bathroom', 'A bigger-feeling bathroom in an afternoon: mirror placement, humidity-loving plants and warm towels.', 'The mirror trick: hang the largest mirror the wall allows, opposite or beside the window. It doubles your light and makes the smallest bathroom feel open.
+
+Bathrooms are the easiest place to keep plants alive, the humidity does the watering work. Pothos, ferns and spider plants thrive on a shelf above the sink.
+
+Finish with senses: one folded stack of matching towels, one wooden stool, one candle. Three calm objects beat ten random bottles.', 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80&auto=format&fit=crop', 'Bright bathroom with a round mirror and trailing green plants', '4 min read', true, '2026-11-19 09:00:00+00') on conflict (slug) do nothing;
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('floating-wooden-shelves-diy', 'Weekend DIY: floating wooden shelves anyone can hang', 'DIY', 'One plank, two brackets, one level. A Saturday-morning project with a full tools list and the mistakes to skip.', 'You need: one pine plank cut to size at the shop, two hidden or L brackets, a level, wall plugs for your wall type, and sandpaper. Total tool count: a drill and a screwdriver.
+
+Find the studs or use proper plugs, this is the step everyone skips and the only one that matters for safety. Mark, level, drill, hang.
+
+Style in threes: one plant, one stack of books, one candle or frame per shelf. Leave a third of each shelf empty and it will always look deliberate.', 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80&auto=format&fit=crop', 'Handmade wooden floating wall shelves with small plants and candles', '5 min read', true, '2026-11-16 09:00:00+00') on conflict (slug) do nothing;
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('dining-table-styling', 'Dining table styling for everyday meals, not just guests', 'Small Spaces', 'A centrepiece that moves in 10 seconds, placemats that live on the table, and lighting that flatters weeknight dinner.', 'The rule is simple: your everyday table should take under a minute to clear for homework, laptops or a board game. Style it with one tray, everything lives on the tray.
+
+Placemats that stay out are not lazy, they protect the wood and make a plain meal feel set. Linen or woven ones wash easily and age well.
+
+Eat under warm, low light when you can. A pendant or even a candle in the centre changes an ordinary Tuesday dinner more than any recipe.', 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800&q=80&auto=format&fit=crop', 'Wooden dining table set with bowls, flowers and warm lighting', '4 min read', true, '2026-11-12 09:00:00+00') on conflict (slug) do nothing;
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('cozy-work-corner', 'A cozy work corner in 1 square metre: desk, light & storage', 'Small Spaces', 'No spare room needed. A corner desk setup with vertical storage, kind light for video calls and a plant or two.', 'Pick a corner near a window but not facing it, you get daylight without screen glare. A 100cm desk is enough for a laptop, notebook and lamp.
+
+Store vertically: one shelf above the desk holds everything that would otherwise spread. Desk surface rule: laptop, lamp, one plant, nothing else permanent.
+
+For calls, light your face from the front with a warm lamp at eye level, and put one calm thing behind you: a plant, a frame, a shelf. That is the whole studio.', 'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=800&q=80&auto=format&fit=crop', 'Cozy home office corner with desk, laptop, shelves and plants', '6 min read', true, '2026-11-09 09:00:00+00') on conflict (slug) do nothing;
+insert into public.posts (slug, title, category, excerpt, body, image_url, image_alt, read_time, published, created_at) values ('houseplants-for-low-light', 'Houseplants for low light: 9 that forgive beginners', 'Living Room', 'No sunny windowsill? No problem. Snake plants, pothos and 7 more that survive shade, neglect and busy owners.', 'Low light does not mean no light, it means no direct sun. The forgiving nine: snake plant, pothos, ZZ plant, spider plant, fern, philodendron, peace lily, cast iron plant and Chinese evergreen.
+
+Water less than you think. Most indoor plants die from kindness, wet roots in a dark corner. Check the top 5cm of soil is dry before you water.
+
+Group plants together in a corner rather than scattering singles. They share humidity, look like a collection, and are easier to water in one trip.', 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80&auto=format&fit=crop', 'Living room filled with houseplants on shelves and by the window', '7 min read', true, '2026-11-05 09:00:00+00') on conflict (slug) do nothing;
